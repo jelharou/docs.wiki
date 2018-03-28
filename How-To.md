@@ -1,4 +1,4 @@
-# Move Github Wiki
+# Move Github Wiki To Different Repository
 1. Create new repository with wiki and initial page if not already created
 2. `git clone <old-repository>.wiki.git`
 3. `cd <local-directory>`
