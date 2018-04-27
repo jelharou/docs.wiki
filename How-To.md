@@ -1,6 +1,14 @@
 # Github
 * [[Move Github Wiki To Different Repository]]
 
+# Docker
+* Enter docker container shell
+> sudo docker exec -it [name] bash
+
 # Linux
 * Find Largest files/directories
 > du -Sh | sort -rh | head -5
+* Increase max_conntrack 
+  * > /sbin/sysctl -w net.netfilter.nf_conntrack_max=262144
+  * update `/etc/sysctl.cnf`
+  * add `nf_conntrack` to `/etc/modules`
