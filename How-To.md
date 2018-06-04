@@ -10,5 +10,5 @@
 > du -Sh | sort -rh | head -5
 * Increase max_conntrack 
   * > /sbin/sysctl -w net.netfilter.nf_conntrack_max=262144
-  * update `/etc/sysctl.cnf`
+  * > apt-get install conntrack
   * add `nf_conntrack` to `/etc/modules`
