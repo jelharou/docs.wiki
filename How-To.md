@@ -12,3 +12,8 @@
   * > /sbin/sysctl -w net.netfilter.nf_conntrack_max=262144
   * > apt-get install conntrack
   * add `nf_conntrack` to `/etc/modules`
+
+
+* Increase cpu frequency - increases power
+sudo apt-get install cpufrequtils
+for i in `seq 0 31`; do  cpufreq-set -c $i -r -g performance; done
