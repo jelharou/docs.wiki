@@ -19,4 +19,4 @@
   
   * ```for i in `seq 0 31`; do  cpufreq-set -c $i -r -g performance; done```
 * View process actual limits
-  * > cat /proc/<pid>/limits
+  * ```cat /proc/<pid>/limits```
