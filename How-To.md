@@ -20,3 +20,5 @@
   * ```for i in `seq 0 31`; do  cpufreq-set -c $i -r -g performance; done```  where 31 is the index of the last cpu.  Use `grep -c ^processor /proc/cpuinfo` to get number of cpus.
 * View process actual limits
   * ```cat /proc/<pid>/limits```
+
+* https://www.tecmint.com/disable-swap-partition-in-centos-ubuntu/
