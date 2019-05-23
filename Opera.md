@@ -1,4 +1,4 @@
-Why do I currently us the Opera Browser?
+Why do I currently use the Opera Browser?
 
 # Advantages
 * Built-in Ad Blocker
