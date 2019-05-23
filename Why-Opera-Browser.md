@@ -1,9 +1,9 @@
-# Opera Browser
+I currently use Opera Browser.
 
 # Advantages
 * Built-in Ad Blocker
-* WhatsAp Client
-* Built in Screen capture
+* WhatsAps Client
+* Built-in Screen Capture tool
 * Support for Chrome Extensions
 
 # To Be Improved
