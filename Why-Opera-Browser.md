@@ -6,6 +6,7 @@ I currently use Opera Browser.
 * Built-in Screen Capture tool
 * Support for Chrome Extensions
 
-# To Be Improved
-* Stackable Tabs like Vivaldi
+# Potential alternatives
+* Vivaldi - Stackable tabs
+* Brave - Ad control/monetisation
 
