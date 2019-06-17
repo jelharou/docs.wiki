@@ -9,7 +9,7 @@ docker run hello-world   # Execute Docker image
 docker image ls          # List Docker images
 docker container ls      # List Docker containers (running)
 docker container ls -a   # all
-docker container ls -aq  # all in quiet mode
+docker container ls -aq  # all in quiet mode (only IDs)
 ```
 
 # Containers
@@ -50,7 +50,7 @@ docker swarm leave --force                       # Take down a single node swarm
 
 ```SQL
 docker-machine create --driver virtualbox myvm1                          # Create a VM (Mac, Win7, Linux)
-docker-machine create -d hyperv --hyperv-virtual-switch "myswitch" myvm1   # Win10
+docker-machine create -d hyperv --hyperv-virtual-switch "myswitch" myvm1 # Win10
 docker-machine env myvm1                                                 # View basic information about your node
 docker-machine ssh myvm1 "docker node ls"                                # List the nodes in your swarm
 docker-machine ssh myvm1 "docker node inspect <node ID>"                 # Inspect a node
@@ -70,4 +70,9 @@ docker-machine ssh myvm1 "docker stack deploy -c <file> <app>"           # Deplo
 eval $(docker-machine env -u)                                            # Disconnect shell from VMs, use native docker
 docker-machine stop $(docker-machine ls -q)                              # Stop all running VMs
 docker-machine rm $(docker-machine ls -q)                                # Delete all VMs and their disk images
+```
+
+# Stacks
+```SQL
+
 ```
