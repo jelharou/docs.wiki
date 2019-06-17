@@ -1,25 +1,20 @@
-## List Docker CLI commands
-`docker`
+# Intro
 
-`docker container`
+```bash
+docker   # List Docker CLI commands
+docker container
 
-## Display Docker version and info
-`docker -v`
+docker -v   # Display Docker version and info
+docker info
 
-`docker info`
+docker run hello-world   # Execute Docker image
 
-## Execute Docker image
-`docker run hello-world`
+docker image ls   # List Docker images
 
-## List Docker images
-`docker image ls`
-
-## List Docker containers (running, all, all in quiet mode)
-`docker container ls`
-
-`docker container ls -a`
-
-`docker container ls -aq`
+docker container ls   # List Docker containers (running, all, all in quiet mode)
+docker container ls -a
+docker container ls -aq
+```
 
 ## Create image using this directory's Dockerfile
 `docker build -t friendlyhello`
