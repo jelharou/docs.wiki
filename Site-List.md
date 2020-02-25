@@ -6,7 +6,7 @@
 # Deals
 * https://www.hotukdeals.com - UK
 
-# Advice
+# Advice/Recommendations
 * https://www.which.co.uk - UK
 * https://www.moneysavingexpert.com - UK
 
