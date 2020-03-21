@@ -20,9 +20,9 @@ _This increases power consumption_
 Get the number of cpus
 > grep -c processor /proc/cpuinfo
 
-Where 31 is number of cpus - 1:
-
 > ```for i in `seq 0 31`; do  cpufreq-set -c $i -r -g performance; done```
+
+where 31 is number of cpus - 1
 
 
 ## View actual process limits
@@ -30,4 +30,8 @@ Where 31 is number of cpus - 1:
 > cat /proc/<pid>/limits
 
 
+
+
+
+----
 https://www.tecmint.com/disable-swap-partition-in-centos-ubuntu/
