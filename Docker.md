@@ -1,6 +1,10 @@
+Enter docker container shell
+> docker exec -it [name] bash
+
+
 # Intro
 
-```SQL
+```Shell
 docker                   # List Docker CLI commands
 docker container
 docker -v                # Display Docker version 
@@ -14,7 +18,7 @@ docker container ls -aq  # all in quiet mode (only IDs)
 
 # Containers
 
-```SQL
+```Shell
 docker build -t friendlyhello .                    # Create image using this directory's Dockerfile
 docker run -p 4000:80 friendlyhello                # Run "friendlyhello" mapping port 4000 to 80
 docker run -d -p 4000:80 friendlyhello             # Same thing, but in detached mode
@@ -35,7 +39,7 @@ docker build -t friendlyhello                      # Create image using this dir
 ```
 
 # Services
-```SQL
+```Shell
 docker stack ls                                  # List stacks or apps
 docker stack deploy -c <composefile> <appname>   # Run the specified Compose file
 docker service ls                                # List running services associated with an app
@@ -48,7 +52,7 @@ docker swarm leave --force                       # Take down a single node swarm
 
 # Swarms
 
-```SQL
+```Shell
 docker-machine create --driver virtualbox myvm1                          # Create a VM (Mac, Win7, Linux)
 docker-machine create -d hyperv --hyperv-virtual-switch "myswitch" myvm1 # Win10
 docker-machine env myvm1                                                 # View basic information about your node
@@ -70,9 +74,4 @@ docker-machine ssh myvm1 "docker stack deploy -c <file> <app>"           # Deplo
 eval $(docker-machine env -u)                                            # Disconnect shell from VMs, use native docker
 docker-machine stop $(docker-machine ls -q)                              # Stop all running VMs
 docker-machine rm $(docker-machine ls -q)                                # Delete all VMs and their disk images
-```
-
-# Stacks
-```SQL
-
 ```
