@@ -30,8 +30,10 @@ where 31 is number of cpus - 1
 > cat /proc/<pid>/limits
 
 
+## Update Packages
+> sudo apt update
+
+> sudo apt ugrade
 
 
-
-----
-https://www.tecmint.com/disable-swap-partition-in-centos-ubuntu/
+## https://www.tecmint.com/disable-swap-partition-in-centos-ubuntu/
