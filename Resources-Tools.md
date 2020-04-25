@@ -1,7 +1,13 @@
+## https://cloudpingtest.com/
 
-## https://devdocs.io  All dev documentation
+## https://crontab.guru
+Test cron syntax
 
-## https://crontab.guru  Test cron syntax
-## https://www.ssllabs.com/ssltest/analyze.html  Check SSL
+## https://devdocs.io 
+Dev documentation
 
-## https://portainer.io  Docker Management UI 
+## https://portainer.io 
+Docker Management UI 
+
+## https://www.ssllabs.com/ssltest/analyze.html  
+Check SSL
