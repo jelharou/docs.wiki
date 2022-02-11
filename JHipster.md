@@ -5,11 +5,12 @@ https://www.jhipster.tech/
 1. Install JHipster `npm install -g generator-jhipster`
 
 ## For NodeJS Backend
+
+https://github.com/jhipster/generator-jhipster-nodejs
+
 _Could not get it to build correctly.  Jhipster blueprint does not seem to be updated, even the provided docker image_
 
 (Node 14)
-
-https://github.com/jhipster/generator-jhipster-nodejs
 
 ```
 npm install -g generator-jhipster-nodejs
