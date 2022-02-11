@@ -16,5 +16,5 @@ npm install -g generator-jhipster-nodejs
 npm install -g yo
 ```
 
-## Entity Generation
+# Entity Generation
 Account and User are protected keyworks, as well as accountId, so cannot be used.
