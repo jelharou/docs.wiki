@@ -18,4 +18,7 @@ npm install -g yo
 ```
 
 # Entity Generation
+
+https://start.jhipster.tech/jdl-studio
+
 Account and User are protected keyworks, as well as accountId, so cannot be used.
