@@ -17,8 +17,21 @@ npm install -g generator-jhipster-nodejs
 npm install -g yo
 ```
 
+
+# Application Generation
+
+https://start.jhipster.tech/generate-application
+
+## Testing Tools
+* Cucumber version is deprecated.
+* Protractor is no longer supportedd
+
 # Entity Generation
 
 https://start.jhipster.tech/jdl-studio
 
-Account and User are protected keyworks, as well as accountId, so cannot be used.
+Cannot use the following Entity names:
+* Account - keyword
+* User -  already used
+
+Cannot use fields made up of entityname + Id
