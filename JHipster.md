@@ -8,9 +8,9 @@ https://www.jhipster.tech/
 
 https://github.com/jhipster/generator-jhipster-nodejs
 
-_Could not get it to build correctly.  Jhipster blueprint does not seem to be updated, even the provided docker image_
+_Could not get it to build correctly, not even by using the provided docker image.  Jhipster blueprint does not seem to be updated/supported correctly._
 
-(Node 14)
+Using Node 14:
 
 ```
 npm install -g generator-jhipster-nodejs
@@ -25,6 +25,14 @@ https://start.jhipster.tech/generate-application
 ## Testing Tools
 * Cucumber version is deprecated.
 * Protractor is no longer supportedd
+
+# Enable CI-CD
+
+Do not rely on 
+https://start.jhipster.tech/ci-cd
+
+Instead
+`jhipster ci-cd`
 
 # Entity Generation
 
