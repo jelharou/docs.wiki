@@ -34,6 +34,8 @@ https://start.jhipster.tech/ci-cd
 Instead
 `jhipster ci-cd`
 
+Still need to apply Sonar integration details as per sonarcloud.io
+
 # Entity Generation
 
 https://start.jhipster.tech/jdl-studio
