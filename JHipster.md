@@ -34,7 +34,9 @@ https://start.jhipster.tech/ci-cd
 Instead
 `jhipster ci-cd`
 
-Still need to apply Sonar integration details as per sonarcloud.io
+Still need to apply Sonar integration details as per http://sonarcloud.io
+* Add properties to pom.xml
+* Update mvnw call in github action
 
 # Entity Generation
 
