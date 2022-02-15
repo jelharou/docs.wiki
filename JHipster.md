@@ -52,5 +52,5 @@ Cannot use fields made up of entityname + Id
 
 https://github.com/hipster-labs/generator-jhipster-entity-audit
 
-Could not use this JHipster generator to add audit fields/logs.  It looks like it is no longer maintained and not compatible with the latest version of JHipster.
+_Could not use this JHipster generator to add audit fields/logs.  It looks like it is no longer maintained and not compatible with the latest version of JHipster._
 
