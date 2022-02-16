@@ -22,6 +22,8 @@ npm install -g yo
 
 https://start.jhipster.tech/generate-application
 
+Very handy but offers fewer options than `jhipster`
+
 ## Testing Tools
 * Cucumber version is deprecated.
 * Protractor is no longer supportedd
@@ -42,11 +44,13 @@ Still need to apply Sonar integration details as per http://sonarcloud.io
 
 https://start.jhipster.tech/jdl-studio
 
-Cannot use the following Entity names:
-* Account - keyword
-* User -  already used
+* Cannot use the following Entity names:
+  * Account
+  * User
+* Cannot use fields such as  `entityname + Id`
+* Making a side of a relationship required enforces Foreign Key constraints
+* Filter generated code does not have good code coverage
 
-Cannot use fields made up of entityname + Id
 
 # Audit
 
