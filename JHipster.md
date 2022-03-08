@@ -8,7 +8,7 @@ https://www.jhipster.tech/
 
 https://github.com/jhipster/generator-jhipster-nodejs
 
-_Could not get it to build correctly, not even by using the provided docker image.  Jhipster blueprint does not seem to be updated/supported correctly._
+_Issues with npm.  try with yarn_
 
 Using Node 14:
 
