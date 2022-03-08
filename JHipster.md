@@ -8,7 +8,9 @@ https://www.jhipster.tech/
 
 https://github.com/jhipster/generator-jhipster-nodejs
 
-_Issues with npm.  try with yarn_
+_Issues with npm.  Try with yarn._
+
+_Does not offer all JHipster features._
 
 Using Node 14:
 
@@ -17,8 +19,9 @@ npm install -g generator-jhipster-nodejs
 npm install -g yo
 ```
 
+_Does not offer all JHipster features_
 
-# Application Generation
+# Application Generation (Java)
 
 https://start.jhipster.tech/generate-application
 
