@@ -27,10 +27,6 @@ https://start.jhipster.tech/generate-application
 
 Very handy but offers fewer options than `jhipster`
 
-## Testing Tools
-* Cucumber version is deprecated.
-* Protractor is no longer supportedd
-
 # Enable CI-CD
 
 Do not rely on 
@@ -48,12 +44,10 @@ Still need to apply Sonar integration details as per http://sonarcloud.io
 https://start.jhipster.tech/jdl-studio
 
 * Cannot use the following Entity names:
-  * Account
-  * User
+  * Account - reserved key word
+  * User - already created
 * Cannot use fields such as  `entityname + Id`
 * Making a side of a relationship required enforces Foreign Key constraints
-* Filter generated code does not have good code coverage
-
 
 # Audit
 
