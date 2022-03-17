@@ -4,4 +4,4 @@
 | _DB_ | Flyway | Liquibase || **Liquibase** | More platforms|
 | _JVM_ | OpenJDK | Graal |
 | _Architecture_ | Monolith | Microservices | Serverless |
-
+| _Frameworks_ | Spring * | Micronaut | 
