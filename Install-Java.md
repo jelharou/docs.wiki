@@ -1,4 +1,21 @@
-On Ubuntu (WSL)
+On Linux, including WSL
+
+## Select JDK Version
+https://whichjdk.com/
+
+## Install JDK
+https://sdkman.io/
+* `curl -s "https://get.sdkman.io" | bash` - Install SDKMAN!
+* `sdk java list` - view list of jdks available 
+* `sdk java install` - install 
+* `sdk use java` - switch versions if required
+
+
+
+
+***
+
+## OLD - On Ubuntu (WSL)
 
 
 ## Install OpenJDK
