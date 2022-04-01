@@ -2,8 +2,8 @@
 * Github - cheaper
 * Gitlab - more features
 ### Build Tools
-* Maven - XML
 * Gradle - recommended by Thoughtworks
+* Maven - XML
 ### ORM
 * Flyway - Simpler
 * Liquibase - More platforms
