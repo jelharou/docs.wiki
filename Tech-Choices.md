@@ -1,3 +1,10 @@
+### References
+* https://12factor.net/
+* https://landscape.cncf.io/
+* https://www.thoughtworks.com/radar
+
+***
+
 ### Source Code
 * Github - cheaper
 * Gitlab - more features
