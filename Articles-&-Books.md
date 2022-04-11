@@ -1,4 +1,5 @@
 * Hexagonal Architecture - https://alistair.cockburn.us/hexagonal-architecture/
+* The Twelve-Factor App - https://12factor.net/
 
 
 # DDD
