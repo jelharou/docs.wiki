@@ -19,7 +19,6 @@ npm install -g generator-jhipster-nodejs
 npm install -g yo
 ```
 
-_Does not offer all JHipster features_
 
 # Application Generation (Java)
 
