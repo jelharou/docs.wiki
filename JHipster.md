@@ -55,3 +55,5 @@ https://github.com/hipster-labs/generator-jhipster-entity-audit
 
 _Could not use this JHipster generator to add audit fields/logs.  It looks like it is no longer maintained and not compatible with the latest version of JHipster._
 
+# Micro Services Example
+* https://medium.com/jhipster/create-full-microservice-stack-using-jhipster-domain-language-under-30-minutes-ecc6e7fc3f77
