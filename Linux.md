@@ -30,7 +30,7 @@ where 31 is number of cpus - 1
 
 ## View actual process limits
 
-> cat /proc/<pid>/limits
+> cat /proc/[pid]/limits
 
 
 ## Update Packages
