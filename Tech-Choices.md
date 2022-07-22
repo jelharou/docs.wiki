@@ -7,10 +7,10 @@
 
 ### Source Code
 * Github - cheaper
-* Gitlab - more features
+* Gitlab - free private wikis, more features
 ### Build Tools
 * Gradle - recommended by Thoughtworks
-* Maven - XML
+* Maven - more common
 ### ORM
 * Flyway - Simpler
 * Liquibase - More platforms
