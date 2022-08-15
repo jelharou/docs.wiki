@@ -42,12 +42,16 @@ Still need to apply Sonar integration details as per http://sonarcloud.io
 
 https://start.jhipster.tech/jdl-studio
 
-* Cannot use the following Entity names:
-  * Account - reserved
-  * User - created internally
-  * *Detail - reserved
-* Cannot use fields such as  `entityname + Id`
-* Making a side of a relationship required enforces Foreign Key constraints
+* Cannot use the following reserved entity names:
+  * Account
+  * Identity
+  * Transaction
+  * User
+  * `*Detail`
+* Cannot use the following reserved field names:
+  * id
+  * value
+  * `entityname + Id`
 
 # Audit
 
