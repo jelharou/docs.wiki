@@ -3,6 +3,7 @@ https://www.jhipster.tech/
 # Installation
 1. Install Java and Node.js
 1. Install JHipster `npm install -g generator-jhipster`
+1. Optionally `npm install -g yo`
 
 ## For NodeJS Backend
 
@@ -11,13 +12,6 @@ https://github.com/jhipster/generator-jhipster-nodejs
 _Issues with npm.  Try with yarn._
 
 _Does not offer all JHipster features._
-
-Using Node 14:
-
-```
-npm install -g generator-jhipster-nodejs
-npm install -g yo
-```
 
 
 # Application Generation (Java)
@@ -38,11 +32,13 @@ Still need to apply Sonar integration details as per http://sonarcloud.io
 * Add properties to pom.xml
 * Update mvnw call in github action
 
-# Entity Generation
+# Entity Generation (JDL)
 
 https://start.jhipster.tech/jdl-studio
 
-* Cannot use the following reserved entity names:
+Execute `jhipster jdl <file>`
+
+* Cannot use reserved entity names:
   * Account
   * Identity
   * Transaction
