@@ -66,7 +66,10 @@ _Could not use this JHipster generator to add audit fields/logs.  It looks like 
 
 The current version (7.9.2) is configured for Java 11.  You need to make the following changes:
 * pom.xml
-  * Update Java version: `<java.version>11</java.version>` ->  `<java.version>17</java.version>`
-  * Update docker image: `<jib-maven-plugin.image>eclipse-temurin:11-jre-focal</jib-maven-plugin.image>` to `<jib-maven-plugin.image>eclipse-temurin:17-jre-focal</jib-maven-plugin.image>`
+  * Update Java version:
+    * `<java.version>11</java.version>` ->  `<java.version>17</java.version>`
+  * Update docker image:
+    * `<jib-maven-plugin.image>eclipse-temurin:11-jre-focal</jib-maven-plugin.image>` to `<jib-maven-plugin.image>eclipse-temurin:17-jre-focal</jib-maven-plugin.image>`
 * .devcontainer/Dockerfile
-  * Update docker file variant: `ARG VARIANT="11"` -> `ARG VARIANT="17"`
+  * Update docker file variant:
+    * `ARG VARIANT="11"` -> `ARG VARIANT="17"`
