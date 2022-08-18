@@ -50,7 +50,8 @@ Execute `jhipster jdl <file>`
   * id
   * value
   * `entityname + Id`
-* DTOs are created in the Service layer! We do need to distinguish between JPA entities and service entities, but this results in dumb service entities, and they wouldl still need to be mapped to rest controller specific entities.
+* **DTOs are created in the Service layer.** We do need to distinguish between JPA entities and service entities, but this results in dumb service entities. 
+ They would still need to be mapped to web/rest specific entities.
 
 # Audit
 
