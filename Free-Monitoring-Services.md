@@ -4,12 +4,12 @@ These represent applciations offering a free tier to monitor web applications an
 
 Tool | Max Checks | Max Frequency | Comment
 ---|---|---|---
-Grafana Cloud Synthetic Monitoring | n/a | n/a | Overkill if not already using
-NewRelic | n/a | n/a | Overkill if not already using
+Grafana Cloud [Synthetic Monitoring](https://grafana.com/docs/grafana-cloud/synthetic-monitoring/) | n/a | n/a | Overkill if not already using
+[NewRelic](https://newrelic.com/) | n/a | n/a | Overkill if not already using
 |||
-FreshPing | 50 | 1 min
-UptimeRobot | 50 | 5 min
-Better Uptime | 10 | 3 min
-StatusCake | 10 | 5 min
+[FreshPing](https://www.freshworks.com/website-monitoring/) | 50 | 1 min
+[UptimeRobot](https://uptimerobot.com/) | 50 | 5 min
+[Better Uptime](https://betterstack.com/better-uptime/) | 10 | 3 min
+[StatusCake](https://www.statuscake.com/) | 10 | 5 min
 
 Individual/dedicated tools are simpler but there is a lot to be gained by having a centralized location for all metrics/logs/statuses.
