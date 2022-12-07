@@ -4,8 +4,8 @@ These represent applciations offering a free tier to monitor web applications an
 
 Tool | Max Checks | Max Frequency | Comment
 ---|---|---|---
-Grafana Cloud [Synthetic Monitoring](https://grafana.com/docs/grafana-cloud/synthetic-monitoring/) | n/a | n/a | Overkill if not already using
-[NewRelic](https://newrelic.com/) | n/a | n/a | Overkill if not already using
+Grafana Cloud [Synthetic Monitoring](https://grafana.com/docs/grafana-cloud/synthetic-monitoring/) | n/a | n/a | Overkill if not already used
+[NewRelic](https://newrelic.com/) | n/a | n/a | Overkill if not already used
 |||
 [FreshPing](https://www.freshworks.com/website-monitoring/) | 50 | 1 min
 [UptimeRobot](https://uptimerobot.com/) | 50 | 5 min
