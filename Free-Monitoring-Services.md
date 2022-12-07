@@ -1,9 +1,11 @@
 To monitor websites and apis
 
+These represent applciations offering a free tier to monitor web applications and apis.
+
 Tool | Max Checks | Max Frequency | Comment
 ---|---|---|---
-Grafana Cloud Synthetic Monitoring | w/n free tier | w/n free tier | Overkill if not already using
-NewRelic | w/n free Tier | w/n free tier | Overkill if not already using
+Grafana Cloud Synthetic Monitoring | n/a | n/a | Overkill if not already using
+NewRelic | n/a | n/a | Overkill if not already using
 |||
 FreshPing | 50 | 1 min
 UptimeRobot | 50 | 5 min
