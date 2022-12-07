@@ -1,6 +1,6 @@
 To monitor websites and apis
 
-These represent applciations offering a free tier to monitor web applications and apis.
+These represent monitoring applications like `pingdom`, which offer a free tier good enough for a startup.
 
 Tool | Max Checks | Max Frequency | Comment
 ---|---|---|---
@@ -12,4 +12,4 @@ Grafana Cloud [Synthetic Monitoring](https://grafana.com/docs/grafana-cloud/synt
 [Better Uptime](https://betterstack.com/better-uptime/) | 10 | 3 min
 [StatusCake](https://www.statuscake.com/) | 10 | 5 min
 
-Individual/dedicated tools are simpler but there is a lot to be gained by having a centralized location for all metrics/logs/statuses.
+The dedicated tools are simpler and offer public status pages, but there is a lot to be gained by having a centralized location for all metrics/logs/statuses.
