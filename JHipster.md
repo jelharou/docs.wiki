@@ -31,6 +31,7 @@ Instead
 https://start.jhipster.tech/jdl-studio
 
 Execute `jhipster jdl <file>`
+
 I recommend including these flags:
 * `--skip-jhipster-dependencies` to reuse you existing copy of jhipster and not the lastes published one
 * `--monorepository` for microservices to be part of a single monorepository
